@@ -7,7 +7,7 @@ import Button from "../components/Button";
 const interests = [
   "Backend development",
   "Linux",
-  "Artificial intelligence, with a focus on machine learning",
+  "Artificial Intelligence",
   "Cybersecurity",
   "System programming",
 ];
