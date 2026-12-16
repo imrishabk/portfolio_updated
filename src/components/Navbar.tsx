@@ -16,15 +16,22 @@ function Navbar({ children, navItems }: NavbarProps) {
           {children}
         </div>
         <button
+          type="button"
           className={`navbar-toggle ${isOpen ? "active" : ""}`}
           onClick={() => setOpen(!isOpen)}
+          aria-label="Toggle menu"
+          aria-expanded={isOpen}
         >
           &#9776;
         </button>
         <ul className={`navbar-links ${isOpen ? "active" : ""}`}>
           {Object.entries(navItems).map(([label, href]) => (
-            <li key={href} className="component-nav-bar-list">
-              <a href={href} className="component-nav-bar-link">
+            <li key={href}>
+              <a
+                href={href}
+                className="navbar-link"
+                onClick={() => setOpen(false)}
+              >
                 {label}
               </a>
             </li>
@@ -43,7 +50,9 @@ function DefaultNav() {
 
   return (
     <Navbar navItems={navItems}>
-      <a href="https://github.com/imrishhh">Rishhh (Rishab Karki)</a>
+      <a href="https://github.com/imrishabk" target="_blank" rel="noreferrer">
+        Rishab Karki
+      </a>
     </Navbar>
   )
 }

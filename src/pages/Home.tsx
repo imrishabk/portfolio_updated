@@ -4,9 +4,40 @@ import "./Home.css";
 import Contact from "../components/Contact";
 import Button from "../components/Button";
 
+const interests = [
+  "Backend development",
+  "Linux",
+  "Artificial intelligence, with a focus on machine learning",
+  "Cybersecurity",
+  "System programming",
+];
+
+const skills: { label: string; items: string[] }[] = [
+  {
+    label: "Programming languages",
+    items: ["Go", "Python", "TypeScript", "C/C++", "Rust"],
+  },
+  {
+    label: "Backend",
+    items: ["GoFiber", "Express", "FastAPI", "Django"],
+  },
+  {
+    label: "Databases",
+    items: ["PostgreSQL", "MySQL", "Redis", "MongoDB"],
+  },
+  {
+    label: "Version control",
+    items: ["Git", "GitHub", "Codeberg"],
+  },
+  {
+    label: "DevOps and infrastructure",
+    items: ["Docker", "Linux", "Bare-metal servers", "Nginx"],
+  },
+];
+
 function Home() {
   const navItems: Record<string, string> = {
-    resume: "/resume.pdf"
+    Resume: "/resume.pdf",
   };
 
   useEffect(() => {
@@ -14,46 +45,82 @@ function Home() {
   }, []);
 
   return (
-    <div className="home-container">
-      <div>
-        <Navbar navItems={navItems}>
-          <a href="https://github.com/imrishabk" target="_blank">imrishabk</a>
-        </Navbar>
-      </div>
-      <div className="home-card-container" style={{ paddingTop: "80px" }}>
-        <div className="home-card-content">
-          <h2>About Me</h2>
-          <p>
-            Hey, I'm <span className="home-card-content-name">Rishab Karki</span> — an undergraduate computer science student passionate
-            about building and learning.
-          </p>
-          <h4>Areas of interest:</h4>
-          <ul>
-            <li>Backend Development</li>
-            <li>Linux</li>
-            <li>Artificial Intelligence (Machine Learning specifically)</li>
-            <li>Cybersecurity</li>
-            <li>System Programming</li>
-          </ul>
+    <div className="home">
+      <Navbar navItems={navItems}>
+        <a href="https://github.com/imrishabk" target="_blank" rel="noreferrer">
+          imrishabk
+        </a>
+      </Navbar>
 
-          <h3>Technical Skills</h3>
-          <ul>
-            <li>Programming Languages: Go・Python・Typescript・C/CPP・Rust</li>
-            <li>Backend: GoFiber・Express・FastAPI・Django</li>
-            <li>Databases: PostgreSQL・MySQL・Redis・MongoDB</li>
-            <li>Version Control &amp; Collaboration: Git・Github・Codeberg</li>
-            <li>DevOPS &amp; Infrastructure: Docker・Linux・Bare Metal Servers・Nginx </li>
-          </ul>
-          <p>
-            <Button onClick={() => { window.open('mailto:rishabkarki78@gmail.com', "_blank") }}>
-              Contact Me
-            </Button>
-            <br />
-            <Contact />
+      <main className="home-inner">
+        <header className="hero">
+          <h1 className="hero-name">
+            <span>Rishab</span>
+            <span className="hero-name-last">Karki</span>
+          </h1>
+          <div className="hero-rule" aria-hidden="true" />
+          <p className="hero-lede">
+            Computer science undergraduate. I build backend systems and study
+            how machines work, from the kernel up.
           </p>
+          <div className="hero-actions">
+            <Button
+              onClick={() => {
+                window.location.href = "mailto:rishabkarki78@gmail.com";
+              }}
+            >
+              Contact me
+            </Button>
+            <Contact />
+          </div>
+        </header>
+
+        <div className="content">
+          <section className="section" aria-labelledby="about-title">
+            <h2 className="section-title" id="about-title">
+              About me
+            </h2>
+            <p>
+              I'm <strong>Rishab Karki</strong>. I'm an undergraduate computer
+              science student who likes the parts of software that sit close to
+              the machine: servers, operating systems and the tools that run
+              them. I learn best by building things and taking them apart.
+            </p>
+          </section>
+
+          <section className="section" aria-labelledby="interests-title">
+            <h2 className="section-title" id="interests-title">
+              Areas of interest
+            </h2>
+            <ul className="interest-list">
+              {interests.map((item) => (
+                <li className="interest-item" key={item}>
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </section>
+
+          <section className="section" aria-labelledby="skills-title">
+            <h2 className="section-title" id="skills-title">
+              Technical skills
+            </h2>
+            <dl className="stack-list">
+              {skills.map(({ label, items }) => (
+                <div className="stack-row" key={label}>
+                  <dt className="stack-label">{label}</dt>
+                  <dd className="stack-items">{items.join(", ")}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
         </div>
-      </div >
-    </div >
+      </main>
+
+      <footer className="home-footer">
+        <p>Built and maintained by Rishab Karki. © 2026.</p>
+      </footer>
+    </div>
   );
 }
 

@@ -15,15 +15,13 @@ function Button({
   type = "button",
 }: ButtonProps) {
   return (
-    <div className="button-container">
-      <button
-        type={type}
-        onClick={onClick}
-        className={`${variant} baseStyle`}
-      >
-        {children}
-      </button> 
-    </div>
+    <button
+      type={type}
+      onClick={onClick}
+      className={`baseStyle ${variant}`}
+    >
+      {children}
+    </button>
   )
 }
 

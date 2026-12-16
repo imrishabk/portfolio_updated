@@ -1,6 +1,22 @@
 .contact-list {
   display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.contact-list a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
   font-size: 18px;
-  gap: 20px;
-  text-decoration: none;
+  color: var(--ink);
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.contact-list a:hover {
+  background: var(--accent-soft);
+  color: var(--accent);
 }
