@@ -5,14 +5,15 @@
     height: fit-content;
     min-height: 400px;
     max-height: 1200px;
-    overflow: scroll;
+    overflow: auto;
     scroll-behavior: smooth;
     padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    box-shadow: var(--glow-soft);
     transition: all 0.3s ease-in-out;
-    background-color: #fff;
-    overflow: auto;
+    background-color: var(--panel);
+    color: var(--green);
     scrollbar-width: none; /* Firefox */
     -ms-overflow-style: none; /* Internet Explorer 10+ */
 }
@@ -23,7 +24,8 @@
 
 .card:hover {
     transform: translateY(7px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    border-color: var(--neon);
+    box-shadow: var(--glow-strong);
 }
 
 @media (max-width: 768px) {
@@ -34,6 +36,6 @@
 
     .card:hover {
         transform: translateY(-5px);
-        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        box-shadow: var(--glow-strong);
     }
 }

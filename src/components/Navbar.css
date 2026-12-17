@@ -2,7 +2,7 @@
   position: fixed;
   inset: 0 0 auto 0;
   z-index: 100;
-  background: rgba(238, 241, 245, 0.86);
+  background: rgba(10, 15, 10, 0.88);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--rule);
 }
@@ -25,11 +25,14 @@
   font-weight: 600;
   font-size: 1rem;
   letter-spacing: -0.01em;
-  transition: color 0.18s ease;
+  color: var(--green);
+  text-shadow: var(--glow-soft);
+  transition: color 0.18s ease, text-shadow 0.18s ease;
 }
 
 .navbar-logo a:hover {
-  color: var(--accent);
+  color: var(--neon);
+  text-shadow: var(--glow-strong);
 }
 
 .navbar-links {
@@ -46,15 +49,16 @@
   text-decoration: none;
   font-size: 0.9375rem;
   font-weight: 500;
-  color: var(--ink);
+  color: var(--green);
   padding-bottom: 2px;
   border-bottom: 1px solid transparent;
-  transition: color 0.18s ease, border-color 0.18s ease;
+  transition: color 0.18s ease, border-color 0.18s ease, text-shadow 0.18s ease;
 }
 
 .navbar-link:hover {
-  color: var(--accent);
-  border-color: var(--accent);
+  color: var(--neon);
+  border-color: var(--neon);
+  text-shadow: var(--glow-soft);
 }
 
 .navbar-toggle {
@@ -62,16 +66,17 @@
   padding: 6px 10px;
   font-size: 20px;
   line-height: 1;
-  color: var(--ink);
+  color: var(--green);
   background: none;
   border: 1px solid var(--rule);
-  border-radius: 4px;
+  border-radius: 2px;
   cursor: pointer;
 }
 
 .navbar-toggle.active {
-  color: var(--accent);
-  border-color: var(--accent);
+  color: var(--neon);
+  border-color: var(--neon);
+  box-shadow: var(--glow-soft);
 }
 
 @media (max-width: 720px) {
@@ -88,10 +93,10 @@
     align-items: stretch;
     gap: 0;
     padding: 6px;
-    background: var(--paper-raised);
+    background: var(--panel);
     border: 1px solid var(--rule);
-    border-radius: 6px;
-    box-shadow: 0 12px 24px rgba(18, 25, 33, 0.12);
+    border-radius: 2px;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.5), var(--glow-soft);
     display: none;
   }
 
@@ -103,10 +108,10 @@
     display: block;
     padding: 10px 12px;
     border-bottom: 0;
-    border-radius: 4px;
+    border-radius: 2px;
   }
 
   .navbar-link:hover {
-    background: var(--accent-soft);
+    background: rgba(0, 255, 65, 0.1);
   }
 }

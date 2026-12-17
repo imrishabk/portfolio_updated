@@ -22,11 +22,17 @@
 .hero-name {
   margin: 0;
   font-family: var(--font-display);
-  font-optical-sizing: auto;
-  font-weight: 560;
-  font-size: clamp(3.4rem, 7.4vw, 6.2rem);
-  line-height: 0.92;
-  letter-spacing: -0.035em;
+  font-weight: 700;
+  font-size: clamp(2.6rem, 5.6vw, 4.8rem);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--green);
+  text-shadow: var(--glow-strong);
+  animation: pulse-text 2.8s ease-in-out infinite;
+}
+
+.hero-name:hover {
+  animation: glitch 0.4s steps(2, end) 1;
 }
 
 .hero-name span {
@@ -35,21 +41,24 @@
 
 .hero-name-last {
   padding-left: 0.55em;
+  color: var(--neon);
 }
 
 .hero-rule {
   width: 64px;
-  height: 4px;
+  height: 3px;
   margin: 28px 0 24px;
-  background: var(--accent);
+  background: var(--neon);
+  box-shadow: 0 0 12px rgba(0, 255, 65, 0.7);
+  animation: pulse-glow 2.6s ease-in-out infinite;
 }
 
 .hero-lede {
   margin: 0 0 28px;
-  max-width: 34ch;
-  font-size: 1.0625rem;
-  line-height: 1.6;
-  color: var(--ink-soft);
+  max-width: 38ch;
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: var(--green-dim);
 }
 
 .hero-actions {
@@ -78,16 +87,19 @@
 .section-title {
   margin: 0 0 16px;
   font-family: var(--font-display);
-  font-weight: 500;
-  font-size: clamp(1.4rem, 2.2vw, 1.75rem);
+  font-weight: 600;
+  font-size: clamp(1.15rem, 1.8vw, 1.4rem);
   letter-spacing: -0.01em;
+  color: var(--green);
+  text-shadow: var(--glow-soft);
+  animation: pulse-text 2.8s ease-in-out infinite;
 }
 
 .section p {
   margin: 0;
   max-width: 62ch;
-  font-size: 1.0625rem;
-  line-height: 1.65;
+  font-size: 0.98rem;
+  line-height: 1.7;
 }
 
 .interest-list {
@@ -105,7 +117,7 @@
   gap: 10px;
   padding: 10px 0;
   border-bottom: 1px solid var(--rule);
-  font-size: 1rem;
+  font-size: 0.95rem;
   line-height: 1.45;
 }
 
@@ -114,8 +126,8 @@
   flex: none;
   width: 6px;
   height: 6px;
-  border-radius: 50%;
-  background: var(--accent);
+  background: var(--neon);
+  box-shadow: 0 0 8px rgba(0, 255, 65, 0.7);
   transform: translateY(-2px);
 }
 
@@ -138,13 +150,13 @@
 .stack-label {
   margin: 0;
   padding-top: 2px;
-  font-size: 0.9rem;
-  color: var(--ink-soft);
+  font-size: 0.85rem;
+  color: var(--green-dim);
 }
 
 .stack-items {
   margin: 0;
-  font-size: 1rem;
+  font-size: 0.95rem;
   line-height: 1.5;
 }
 
@@ -153,8 +165,8 @@
   margin: 48px auto 0;
   padding: 20px clamp(20px, 5vw, 56px) 0;
   border-top: 1px solid var(--rule);
-  font-size: 0.85rem;
-  color: var(--ink-soft);
+  font-size: 0.8rem;
+  color: var(--green-dim);
 }
 
 .home-footer p {
@@ -172,7 +184,7 @@
   }
 
   .hero-name {
-    font-size: clamp(3.2rem, 14vw, 5.6rem);
+    font-size: clamp(2.4rem, 11vw, 4.2rem);
   }
 }
 

@@ -7,42 +7,49 @@
   font-weight: 600;
   line-height: 1;
   padding: 14px 22px;
-  border: 1px solid var(--ink);
-  border-radius: 4px;
+  border: 1px solid var(--green);
+  border-radius: 2px;
   cursor: pointer;
-  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease,
+    box-shadow 0.18s ease;
 }
 
 .primary {
-  color: #fff;
-  background: var(--ink);
+  color: #04120a;
+  background: var(--neon);
+  border-color: var(--neon);
+  text-shadow: none;
+  animation: pulse-glow 2.6s ease-in-out infinite;
 }
 
 .primary:hover {
-  color: #fff;
-  background: var(--accent);
-  border-color: var(--accent);
+  color: #04120a;
+  background: var(--green);
+  border-color: var(--green);
+  box-shadow: var(--glow-strong);
 }
 
 .secondary {
-  color: var(--ink);
+  color: var(--green);
   background: transparent;
-  border-color: var(--ink);
+  border-color: var(--rule);
 }
 
 .secondary:hover {
-  background: var(--paper-raised);
-  border-color: var(--accent);
-  color: var(--accent);
+  background: var(--panel);
+  border-color: var(--neon);
+  color: var(--neon);
+  box-shadow: var(--glow-soft);
 }
 
 .danger {
-  color: #fff;
-  background: #b42318;
-  border-color: #b42318;
+  color: #1a0a00;
+  background: var(--red);
+  border-color: var(--red);
 }
 
 .danger:hover {
-  background: #8f1b12;
-  border-color: #8f1b12;
+  background: #ff6b6b;
+  border-color: #ff6b6b;
+  box-shadow: 0 0 14px rgba(255, 77, 77, 0.45);
 }

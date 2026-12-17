@@ -62,6 +62,7 @@ function Home() {
           <p className="hero-lede">
             Computer science undergraduate. I build backend systems and study
             how machines work, from the kernel up.
+            <span className="cursor" aria-hidden="true" />
           </p>
           <div className="hero-actions">
             <Button
