@@ -100,10 +100,7 @@ function Home() {
         <section className="section" aria-labelledby="summary">
           <h2 id="summary">Summary</h2>
           <p>
-            BSc CSIT student who runs production systems for a live gaming
-            community of real users. I own the full lifecycle: managing bare-metal servers and VPSs, setting up and deploying applications behind Cloudflare Tunnel, migrating databases, and building the Laravel, React and Go
-            services on top. I care about reliability, security and automation,
-            and I'm drawn to reverse engineering and cybersecurity.
+            BSc CSIT student who builds backend systems and runs them on real servers. I manage bare-metal servers and VPSs, deploy applications behind Cloudflare Tunnel, migrate databases, and build Laravel, React and Go services for a live community of real users. I care about reliability, security and automation, and I'm drawn to Linux, reverse engineering and cybersecurity.
           </p>
         </section>
 
