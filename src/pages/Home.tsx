@@ -109,9 +109,9 @@ function Home() {
           <div className="entry">
             <div className="entry-head">
               <h3>System Administrator and Developer (Vo1D)</h3>
-              <span>2024 to present</span>
+              <span>2021 to present</span>
             </div>
-            <p className="sub">Zombies on Drugs (ZoD) community, remote</p>
+            <p className="sub">Zombies on Drugs (previously Lost-Souls Community), remote</p>
             <div>
               <ul>
                 <li>
